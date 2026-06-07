@@ -221,6 +221,7 @@ class WorkerConnector:
             "CUDA device id is unknown; cannot register KV caches"
         )
 
+        kv_caches = {k: v for k, v in kv_caches.items() if isinstance(v, torch.Tensor)}
         self._registered_layers = list(kv_caches.keys())
         self._torch_device = next(iter(kv_caches.values())).device
 
