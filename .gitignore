@@ -27,3 +27,11 @@ python/pegaflow/pegaflow-server-py
 
 # Claude
 CLAUDE.local.md
+
+# Secrets & environment
+.env
+.env.*
+.secrets
+*.secrets
+*.key
+*.pem
