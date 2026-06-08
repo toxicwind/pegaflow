@@ -32,6 +32,7 @@ classifiers = [
 [tool.maturin]
 module-name = "pegaflow.pegaflow"
 python-source = "."
+features = ["cuda-13"]
 # Automatically include binaries defined in Cargo.toml [[bin]] sections
 include = ["pegaflow/pegaflow-server-py", "pegaflow/pegaflow-metaserver-py"]
 
